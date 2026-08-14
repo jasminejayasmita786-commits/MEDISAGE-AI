@@ -1,7 +1,7 @@
 <p align="center">
      <img width="2400" height="640" alt="image" src="https://github.com/user-attachments/assets/581a1452-80c4-40a9-a8e1-548e625c5536" />
 </p>
-#🩺 MediSage — RAG-Based Medical Q&A Assistant
+# MediSage — RAG-Based Medical Q&A Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.x-black?logo=flask)
